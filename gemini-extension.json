@@ -1,0 +1,25 @@
+{
+  "name": "mcp-ecommerce-store-discovery",
+  "version": "1.0.2",
+  "description": "MCP server for Ecommerce Store Discovery. Shopify, WooCommerce, or BigCommerce stores that sell a product, each confirmed on its own homepage, with platform evidence, payments, product count, Tranco rank, and contact links. Runs on Apify. Clay-ready outpu",
+  "mcpServers": {
+    "mcp-ecommerce-store-discovery": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-ecommerce-store-discovery"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
