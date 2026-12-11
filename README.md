@@ -23,7 +23,7 @@ An MCP server for the Mamba Labs Ecommerce Store Discovery actor on Apify. Give 
 
 - Searches Google with each keyword plus a footprint the platform prints on its stores, and drops marketplaces, social networks, and reference sites.
 - Reads each candidate's robots.txt and homepage, and returns the store only when the homepage carries the platform's marks, with the evidence and a confidence.
-- Per store: payment methods, subscription apps, currencies, Shopify product count, Tranco rank band and trend, contact emails, phone, and Instagram, Facebook, and TikTok links from the homepage.
+- Per store: payment methods, subscription apps, review apps, the Shopify theme, currencies, Shopify product count, Tranco rank band and trend, contact emails, phone, and Instagram, Facebook, and TikTok links from the homepage.
 - Unconfirmed sites are skipped and not charged.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
