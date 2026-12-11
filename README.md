@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Ecommerce Store Discovery actor on Apify. Give it product keywords and a platform. Each run finds stores through Google, confirms each one on its own homepage, and returns one row per store.
 
+![Ecommerce Store Discovery output sample](docs/screenshots/ecommerce-store-discovery.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
